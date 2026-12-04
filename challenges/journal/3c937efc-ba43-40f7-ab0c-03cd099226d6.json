@@ -1,0 +1,16 @@
+{
+  "id": "3c937efc-ba43-40f7-ab0c-03cd099226d6",
+  "category": "chicken",
+  "order": 0,
+  "totalThreshold": 5,
+  "rewards": {
+    "experiencePoints": 100
+  },
+  "translations": {
+    "en_US": {
+      "title": "Chicken stickers",
+      "description": "Collect 1 type of chicken",
+      "descriptionMultiple": "Collect %d types of chicken"
+    }
+  }
+}

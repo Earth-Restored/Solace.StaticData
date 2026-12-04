@@ -1,0 +1,16 @@
+{
+  "id": "00f8a83f-1cd3-4236-8e48-dc3b3b9ec43b",
+  "category": "sheep",
+  "order": 0,
+  "totalThreshold": 5,
+  "rewards": {
+    "experiencePoints": 100
+  },
+  "translations": {
+    "en_US": {
+      "title": "Sheep stickers",
+      "description": "Collect 1 type of sheep",
+      "descriptionMultiple": "Collect %d types of sheep"
+    }
+  }
+}

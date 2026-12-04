@@ -1,0 +1,16 @@
+{
+  "id": "3767f1ea-bc2d-4bb8-ac0c-82da04d68e24",
+  "category": "pig",
+  "order": 0,
+  "totalThreshold": 5,
+  "rewards": {
+    "experiencePoints": 100
+  },
+  "translations": {
+    "en_US": {
+      "title": "Pig stickers",
+      "description": "Collect 1 type of pig",
+      "descriptionMultiple": "Collect %d types of pigs"
+    }
+  }
+}

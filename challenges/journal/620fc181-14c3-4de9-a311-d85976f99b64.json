@@ -1,0 +1,16 @@
+{
+  "id": "620fc181-14c3-4de9-a311-d85976f99b64",
+  "category": "cow",
+  "order": 0,
+  "totalThreshold": 5,
+  "rewards": {
+    "experiencePoints": 100
+  },
+  "translations": {
+    "en_US": {
+      "title": "Cow stickers",
+      "description": "Collect 1 type of cow",
+      "descriptionMultiple": "Collect %d types of cows"
+    }
+  }
+}

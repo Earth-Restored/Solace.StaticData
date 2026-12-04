@@ -1,0 +1,16 @@
+{
+  "id": "e5766838-d3b7-40c1-a175-a345704c0a7e",
+  "category": "rabbit",
+  "order": 0,
+  "totalThreshold": 5,
+  "rewards": {
+    "experiencePoints": 100
+  },
+  "translations": {
+    "en_US": {
+      "title": "Rabbit stickers",
+      "description": "Collect 1 type of rabbit",
+      "descriptionMultiple": "Collect %d types of rabbits"
+    }
+  }
+}
