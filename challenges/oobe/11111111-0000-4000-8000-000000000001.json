@@ -1,0 +1,17 @@
+{
+  "id": "11111111-0000-4000-8000-000000000001",
+  "order": 1,
+  "totalThreshold": 3,
+  "objectiveType": "TappableCollected",
+  "rewards": {
+    "experiencePoints": 25,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "Tap Around!",
+      "description": "Collect a tappable",
+      "descriptionMultiple": "Collect %d tappables"
+    }
+  }
+}
