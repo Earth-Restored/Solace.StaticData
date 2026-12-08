@@ -1,0 +1,21 @@
+{
+  "id": "cac01383-dc0f-5e16-b856-f9fd8e41a47c",
+  "category": "building",
+  "rarity": "Rare",
+  "totalThreshold": 16,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "70662cf2-a783-3728-1778-5ccd4187d413",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "Track star",
+      "description": "Craft 1 rail",
+      "descriptionMultiple": "Craft %d rails"
+    }
+  }
+}

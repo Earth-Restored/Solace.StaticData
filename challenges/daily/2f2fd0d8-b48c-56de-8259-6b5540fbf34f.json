@@ -1,0 +1,19 @@
+{
+  "id": "2f2fd0d8-b48c-56de-8259-6b5540fbf34f",
+  "category": "collection",
+  "totalThreshold": 3,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "chest",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Treasure time",
+      "description": "Collect 1 chest tappable",
+      "descriptionMultiple": "Collect %d chest tappables"
+    }
+  }
+}

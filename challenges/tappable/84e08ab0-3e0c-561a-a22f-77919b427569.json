@@ -1,0 +1,21 @@
+{
+  "id": "84e08ab0-3e0c-561a-a22f-77919b427569",
+  "category": "collection",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": null,
+  "objectiveMetadata": "rare_mob",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 80,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "A rare sight",
+      "description": "Collect 1 rare mob",
+      "descriptionMultiple": "Collect %d rare mobs"
+    }
+  }
+}

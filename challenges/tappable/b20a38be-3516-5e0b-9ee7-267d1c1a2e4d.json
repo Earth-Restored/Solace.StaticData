@@ -1,0 +1,20 @@
+{
+  "id": "b20a38be-3516-5e0b-9ee7-267d1c1a2e4d",
+  "category": "collection",
+  "rarity": "Uncommon",
+  "totalThreshold": 10,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": "a5a48e3f-4df6-5100-aa95-e81b3273ecd2",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Spark stone",
+      "description": "Collect 1 flint",
+      "descriptionMultiple": "Collect %d flint"
+    }
+  }
+}

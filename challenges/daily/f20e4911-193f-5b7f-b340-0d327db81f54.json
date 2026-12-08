@@ -1,0 +1,19 @@
+{
+  "id": "f20e4911-193f-5b7f-b340-0d327db81f54",
+  "category": "collection",
+  "totalThreshold": 1,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": null,
+  "objectiveMetadata": "adventure_crystal",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "New adventure",
+      "description": "Collect 1 adventure crystal",
+      "descriptionMultiple": "Collect %d adventure crystals"
+    }
+  }
+}

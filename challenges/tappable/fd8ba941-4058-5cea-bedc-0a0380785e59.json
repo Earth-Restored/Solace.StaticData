@@ -1,0 +1,21 @@
+{
+  "id": "fd8ba941-4058-5cea-bedc-0a0380785e59",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "adbdd36c-4e8c-43b9-99c5-be17c1a56761",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "Tough gardening",
+      "description": "Craft 1 iron hoe",
+      "descriptionMultiple": "Craft %d iron hoes"
+    }
+  }
+}

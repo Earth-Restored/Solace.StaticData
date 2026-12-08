@@ -1,0 +1,20 @@
+{
+  "id": "a05664a0-fd78-57f2-87a0-9b0f8578afeb",
+  "category": "collection",
+  "rarity": "Common",
+  "totalThreshold": 5,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": "99daba35-8d70-2281-01ab-bf5471c6f877",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Oink!",
+      "description": "Collect 1 pig",
+      "descriptionMultiple": "Collect %d pigs"
+    }
+  }
+}

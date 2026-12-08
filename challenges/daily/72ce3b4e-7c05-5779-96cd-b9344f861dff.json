@@ -1,0 +1,19 @@
+{
+  "id": "72ce3b4e-7c05-5779-96cd-b9344f861dff",
+  "category": "progression",
+  "totalThreshold": 4,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "ee36c362-6711-f648-980e-96cc891bec56",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75
+  },
+  "translations": {
+    "en_US": {
+      "title": "More fuel!",
+      "description": "Make 1 charcoal",
+      "descriptionMultiple": "Make %d charcoal"
+    }
+  }
+}

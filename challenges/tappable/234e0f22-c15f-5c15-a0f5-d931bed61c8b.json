@@ -1,0 +1,20 @@
+{
+  "id": "234e0f22-c15f-5c15-a0f5-d931bed61c8b",
+  "category": "collection",
+  "rarity": "Uncommon",
+  "totalThreshold": 10,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "grass",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Grassy plains",
+      "description": "Collect 1 grass tappable",
+      "descriptionMultiple": "Collect %d grass tappables"
+    }
+  }
+}

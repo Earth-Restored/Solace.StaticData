@@ -1,0 +1,20 @@
+{
+  "id": "c83e053c-4b2a-54ba-bee1-768cc3d72be5",
+  "category": "collection",
+  "rarity": "Uncommon",
+  "totalThreshold": 5,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "chest",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Treasure trove",
+      "description": "Collect 1 tappable chest",
+      "descriptionMultiple": "Collect %d tappable chests"
+    }
+  }
+}

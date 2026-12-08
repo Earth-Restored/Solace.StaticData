@@ -1,0 +1,20 @@
+{
+  "id": "a212afc3-aa85-51b0-b8ee-f13d61bc3f61",
+  "category": "progression",
+  "rarity": "Uncommon",
+  "totalThreshold": 1,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "720c1ed0-00aa-a2fa-6517-a0dfb544e83a",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Cooking green",
+      "description": "Smelt 1 green dye",
+      "descriptionMultiple": "Smelt %d green dye"
+    }
+  }
+}

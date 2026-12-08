@@ -1,0 +1,21 @@
+{
+  "id": "d1916d71-36c7-55f6-8dc4-539fd9b84293",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "3f473106-d0c3-4f44-9db9-ace843e3a11a",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 100,
+    "rubies": 10
+  },
+  "translations": {
+    "en_US": {
+      "title": "Dig for riches",
+      "description": "Craft 1 diamond shovel",
+      "descriptionMultiple": "Craft %d diamond shovels"
+    }
+  }
+}

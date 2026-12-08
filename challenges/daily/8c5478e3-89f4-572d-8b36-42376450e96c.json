@@ -1,0 +1,19 @@
+{
+  "id": "8c5478e3-89f4-572d-8b36-42376450e96c",
+  "category": "collection",
+  "totalThreshold": 3,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "grass",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 40
+  },
+  "translations": {
+    "en_US": {
+      "title": "Dirt digger",
+      "description": "Collect 1 grass tappable",
+      "descriptionMultiple": "Collect %d grass tappables"
+    }
+  }
+}

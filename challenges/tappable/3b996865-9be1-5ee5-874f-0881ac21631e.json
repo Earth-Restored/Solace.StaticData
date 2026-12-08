@@ -1,0 +1,21 @@
+{
+  "id": "3b996865-9be1-5ee5-874f-0881ac21631e",
+  "category": "completion",
+  "rarity": "Rare",
+  "totalThreshold": 10,
+  "objectiveType": "JournalItemUnlocked",
+  "objectiveTarget": null,
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 150,
+    "rubies": 10
+  },
+  "translations": {
+    "en_US": {
+      "title": "Super sticky book",
+      "description": "Collect 1 new item to the journal",
+      "descriptionMultiple": "Collect %d new items to the journal"
+    }
+  }
+}

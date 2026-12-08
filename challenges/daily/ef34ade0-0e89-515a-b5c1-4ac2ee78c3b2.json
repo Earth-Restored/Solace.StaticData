@@ -1,0 +1,19 @@
+{
+  "id": "ef34ade0-0e89-515a-b5c1-4ac2ee78c3b2",
+  "category": "progression",
+  "totalThreshold": 5,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": null,
+  "objectiveMetadata": "fuel:charcoal",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 60
+  },
+  "translations": {
+    "en_US": {
+      "title": "Cheap fuel",
+      "description": "Smelt 1 object using charcoal",
+      "descriptionMultiple": "Smelt %d objects using charcoal"
+    }
+  }
+}

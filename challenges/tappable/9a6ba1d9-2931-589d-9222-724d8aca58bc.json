@@ -1,0 +1,21 @@
+{
+  "id": "9a6ba1d9-2931-589d-9222-724d8aca58bc",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "837f079f-1257-486a-9ef1-b910da677981",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 100,
+    "rubies": 10
+  },
+  "translations": {
+    "en_US": {
+      "title": "Gold digger",
+      "description": "Craft 1 golden shovel",
+      "descriptionMultiple": "Craft %d golden shovels"
+    }
+  }
+}

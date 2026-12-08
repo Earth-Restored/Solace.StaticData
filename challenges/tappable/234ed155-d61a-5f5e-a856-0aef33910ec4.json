@@ -1,0 +1,21 @@
+{
+  "id": "234ed155-d61a-5f5e-a856-0aef33910ec4",
+  "category": "collection",
+  "rarity": "Rare",
+  "totalThreshold": 25,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": null,
+  "objectiveMetadata": "mob",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 150,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "Zoo keeper",
+      "description": "Collect 1 mob",
+      "descriptionMultiple": "Collect %d mobs"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "5912e39c-6d3f-5dec-8510-fc7a9e1a394f",
+  "category": "building",
+  "rarity": "Rare",
+  "totalThreshold": 20,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "79c98155-b1d5-13e0-ac5d-a8c3c9a48d83",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 90,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "Badlands best",
+      "description": "Smelt 1 terracotta",
+      "descriptionMultiple": "Smelt %d terracotta"
+    }
+  }
+}

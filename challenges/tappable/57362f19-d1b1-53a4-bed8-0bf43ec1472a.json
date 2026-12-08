@@ -1,0 +1,21 @@
+{
+  "id": "57362f19-d1b1-53a4-bed8-0bf43ec1472a",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "fb0cc5c4-f6a9-4f60-a37f-be521d1bcafc",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "Tough attack",
+      "description": "Craft 1 iron sword",
+      "descriptionMultiple": "Craft %d iron swords"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "4599a583-7b33-5e68-bc2f-a017a930faba",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 5,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "a1aaafc1-3fe0-118d-15f7-1edec233ce78",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "Hot potato",
+      "description": "Cook 1 baked potato",
+      "descriptionMultiple": "Cook %d baked potatoes"
+    }
+  }
+}

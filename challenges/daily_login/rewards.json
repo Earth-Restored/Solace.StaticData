@@ -1,0 +1,203 @@
+[
+  {
+    "id": "000d3ab3-4e96-511c-9c6a-b650e472894e",
+    "order": 0,
+    "totalThreshold": 7,
+    "parentId": null,
+    "prerequisiteIds": [],
+    "rewards": {},
+    "translations": {
+      "en_US": {
+        "title": "Daily Login",
+        "description": "Sign in 1 day",
+        "descriptionMultiple": "Sign in %d days"
+      }
+    }
+  },
+  {
+    "id": "48a9acad-2b53-5c29-9fec-8da4c8f2ece7",
+    "order": 1,
+    "totalThreshold": 1,
+    "parentId": "000d3ab3-4e96-511c-9c6a-b650e472894e",
+    "prerequisiteIds": [],
+    "rewards": {
+      "rubies": 5,
+      "inventory": [
+        {
+          "id": "4f16a053-4929-263a-c91a-29663e29df76",
+          "amount": 1
+        }
+      ]
+    },
+    "translations": {
+      "en_US": {
+        "title": "Day 1",
+        "description": "Sign in on Day 1",
+        "descriptionMultiple": "Sign in on Day 1"
+      }
+    }
+  },
+  {
+    "id": "c1634bee-8db9-5797-a4a5-c664d67ccbea",
+    "order": 2,
+    "totalThreshold": 1,
+    "parentId": "000d3ab3-4e96-511c-9c6a-b650e472894e",
+    "prerequisiteIds": [
+      "48a9acad-2b53-5c29-9fec-8da4c8f2ece7"
+    ],
+    "rewards": {
+      "inventory": [
+        {
+          "id": "4f16a053-4929-263a-c91a-29663e29df76",
+          "amount": 1
+        },
+        {
+          "id": "a1bf49f9-1f1f-2a4d-5f7b-c0c5ba833068",
+          "amount": 5
+        }
+      ]
+    },
+    "translations": {
+      "en_US": {
+        "title": "Day 2",
+        "description": "Sign in on Day 2",
+        "descriptionMultiple": "Sign in on Day 2"
+      }
+    }
+  },
+  {
+    "id": "beeba243-90ef-5dcc-918b-88ca00eea155",
+    "order": 3,
+    "totalThreshold": 1,
+    "parentId": "000d3ab3-4e96-511c-9c6a-b650e472894e",
+    "prerequisiteIds": [
+      "c1634bee-8db9-5797-a4a5-c664d67ccbea"
+    ],
+    "rewards": {
+      "rubies": 10,
+      "inventory": [
+        {
+          "id": "4f16a053-4929-263a-c91a-29663e29df76",
+          "amount": 1
+        }
+      ]
+    },
+    "translations": {
+      "en_US": {
+        "title": "Day 3",
+        "description": "Sign in on Day 3",
+        "descriptionMultiple": "Sign in on Day 3"
+      }
+    }
+  },
+  {
+    "id": "dafcac9e-9bcd-580f-92c0-7a13b4c2e2d9",
+    "order": 4,
+    "totalThreshold": 1,
+    "parentId": "000d3ab3-4e96-511c-9c6a-b650e472894e",
+    "prerequisiteIds": [
+      "beeba243-90ef-5dcc-918b-88ca00eea155"
+    ],
+    "rewards": {
+      "inventory": [
+        {
+          "id": "4f16a053-4929-263a-c91a-29663e29df76",
+          "amount": 1
+        },
+        {
+          "id": "8765f3ca-41b4-455e-a8b6-81358e250ee1",
+          "amount": 3
+        }
+      ]
+    },
+    "translations": {
+      "en_US": {
+        "title": "Day 4",
+        "description": "Sign in on Day 4",
+        "descriptionMultiple": "Sign in on Day 4"
+      }
+    }
+  },
+  {
+    "id": "4acf2bf9-9314-5611-9fb5-4208c3bf05a1",
+    "order": 5,
+    "totalThreshold": 1,
+    "parentId": "000d3ab3-4e96-511c-9c6a-b650e472894e",
+    "prerequisiteIds": [
+      "dafcac9e-9bcd-580f-92c0-7a13b4c2e2d9"
+    ],
+    "rewards": {
+      "rubies": 15,
+      "inventory": [
+        {
+          "id": "4f16a053-4929-263a-c91a-29663e29df76",
+          "amount": 1
+        }
+      ]
+    },
+    "translations": {
+      "en_US": {
+        "title": "Day 5",
+        "description": "Sign in on Day 5",
+        "descriptionMultiple": "Sign in on Day 5"
+      }
+    }
+  },
+  {
+    "id": "6bbc484e-8b4a-5d3b-9214-211b1897f115",
+    "order": 6,
+    "totalThreshold": 1,
+    "parentId": "000d3ab3-4e96-511c-9c6a-b650e472894e",
+    "prerequisiteIds": [
+      "4acf2bf9-9314-5611-9fb5-4208c3bf05a1"
+    ],
+    "rewards": {
+      "inventory": [
+        {
+          "id": "4f16a053-4929-263a-c91a-29663e29df76",
+          "amount": 1
+        },
+        {
+          "id": "81a84b7e-928f-7157-254c-6543e90dbc59",
+          "amount": 1
+        }
+      ]
+    },
+    "translations": {
+      "en_US": {
+        "title": "Day 6",
+        "description": "Sign in on Day 6",
+        "descriptionMultiple": "Sign in on Day 6"
+      }
+    }
+  },
+  {
+    "id": "8884eee4-aeb4-5729-9b3b-446460e6151e",
+    "order": 7,
+    "totalThreshold": 1,
+    "parentId": "000d3ab3-4e96-511c-9c6a-b650e472894e",
+    "prerequisiteIds": [
+      "6bbc484e-8b4a-5d3b-9214-211b1897f115"
+    ],
+    "rewards": {
+      "rubies": 25,
+      "inventory": [
+        {
+          "id": "4f16a053-4929-263a-c91a-29663e29df76",
+          "amount": 1
+        },
+        {
+          "id": "123dd088-ba76-71ce-b40c-2f05b948f303",
+          "amount": 1
+        }
+      ]
+    },
+    "translations": {
+      "en_US": {
+        "title": "Day 7",
+        "description": "Sign in on Day 7",
+        "descriptionMultiple": "Sign in on Day 7"
+      }
+    }
+  }
+]

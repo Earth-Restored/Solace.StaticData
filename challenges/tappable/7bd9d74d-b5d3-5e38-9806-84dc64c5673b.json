@@ -1,0 +1,20 @@
+{
+  "id": "7bd9d74d-b5d3-5e38-9806-84dc64c5673b",
+  "category": "collection",
+  "rarity": "Uncommon",
+  "totalThreshold": 10,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "tree",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Chop chop",
+      "description": "Collect 1 tree tappable",
+      "descriptionMultiple": "Collect %d tree tappables"
+    }
+  }
+}

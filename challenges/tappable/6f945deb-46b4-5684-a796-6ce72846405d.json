@@ -1,0 +1,20 @@
+{
+  "id": "6f945deb-46b4-5684-a796-6ce72846405d",
+  "category": "progression",
+  "rarity": "Common",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "f9a704a1-853d-4afd-92f5-285fb2aa2039",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Gardening stick",
+      "description": "Craft 1 wooden hoe",
+      "descriptionMultiple": "Craft %d wooden hoes"
+    }
+  }
+}

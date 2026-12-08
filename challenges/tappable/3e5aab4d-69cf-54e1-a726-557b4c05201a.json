@@ -1,0 +1,21 @@
+{
+  "id": "3e5aab4d-69cf-54e1-a726-557b4c05201a",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "9daf4912-7cd2-172d-6d1b-aa4bd3fc8319",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 100,
+    "rubies": 10
+  },
+  "translations": {
+    "en_US": {
+      "title": "Rich rabbit",
+      "description": "Craft 1 golden carrot",
+      "descriptionMultiple": "Craft %d golden carrots"
+    }
+  }
+}

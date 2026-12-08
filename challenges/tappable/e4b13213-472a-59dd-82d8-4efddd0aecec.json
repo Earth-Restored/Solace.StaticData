@@ -1,0 +1,20 @@
+{
+  "id": "e4b13213-472a-59dd-82d8-4efddd0aecec",
+  "category": "collection",
+  "rarity": "Common",
+  "totalThreshold": 10,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": "bd3db2c5-1dbd-8f99-9064-4547590523ef",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Teacher's pet",
+      "description": "Collect 1 apple",
+      "descriptionMultiple": "Collect %d apples"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "910833ca-513f-5cce-8ae6-4755b6a4a862",
+  "category": "progression",
+  "rarity": "Common",
+  "totalThreshold": 25,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": null,
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 30
+  },
+  "translations": {
+    "en_US": {
+      "title": "I'm smelting",
+      "description": "Smelt 1 item",
+      "descriptionMultiple": "Smelt %d items"
+    }
+  }
+}

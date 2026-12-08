@@ -1,0 +1,19 @@
+{
+  "id": "e04583af-a9ab-54de-b2fa-312b13d5a0e0",
+  "category": "collection",
+  "totalThreshold": 3,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "tree",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 40
+  },
+  "translations": {
+    "en_US": {
+      "title": "Tree chopper",
+      "description": "Collect 1 tree tappable",
+      "descriptionMultiple": "Collect %d tree tappables"
+    }
+  }
+}

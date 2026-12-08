@@ -1,0 +1,21 @@
+{
+  "id": "3c9aaef2-a235-54ec-986b-709b1c9cb37a",
+  "category": "building",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "f998cbd3-433a-db65-8707-0a160bdd63ee",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "Solid bone",
+      "description": "Craft 1 bone block",
+      "descriptionMultiple": "Craft %d bone blocks"
+    }
+  }
+}

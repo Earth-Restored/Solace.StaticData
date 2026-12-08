@@ -1,0 +1,21 @@
+{
+  "id": "86a90c3f-cd74-5969-a4df-dd46fc53037f",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "ab316728-9922-430c-808b-ff3b6e3cd00a",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 100,
+    "rubies": 10
+  },
+  "translations": {
+    "en_US": {
+      "title": "Jeweled axe",
+      "description": "Craft 1 diamond axe",
+      "descriptionMultiple": "Craft %d diamond axes"
+    }
+  }
+}
