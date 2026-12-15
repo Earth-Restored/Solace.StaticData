@@ -1,0 +1,19 @@
+{
+  "id": "bb630f82-7137-5ef5-8737-e959e5d1b48c",
+  "category": "progression",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "73bbd3e1-7346-4eea-ab84-2baaca4fef53",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Stone breaker",
+      "description": "Craft 1 stone pickaxe",
+      "descriptionMultiple": "Craft %d stone pickaxes"
+    }
+  }
+}

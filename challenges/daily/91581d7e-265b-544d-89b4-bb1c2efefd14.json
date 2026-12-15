@@ -1,0 +1,19 @@
+{
+  "id": "91581d7e-265b-544d-89b4-bb1c2efefd14",
+  "category": "collection",
+  "totalThreshold": 5,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": null,
+  "objectiveMetadata": "common_mob",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75
+  },
+  "translations": {
+    "en_US": {
+      "title": "Petting zoo",
+      "description": "Collect 1 common mob",
+      "descriptionMultiple": "Collect %d common mobs"
+    }
+  }
+}

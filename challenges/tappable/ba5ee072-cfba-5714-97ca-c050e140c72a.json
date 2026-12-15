@@ -1,0 +1,21 @@
+{
+  "id": "ba5ee072-cfba-5714-97ca-c050e140c72a",
+  "category": "collection",
+  "rarity": "Rare",
+  "totalThreshold": 1,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": "86d00291-74cf-d564-f4a6-a9f1d6b19713",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 85,
+    "rubies": 10
+  },
+  "translations": {
+    "en_US": {
+      "title": "Rammer",
+      "description": "Collect 1 horned sheep",
+      "descriptionMultiple": "Collect %d horned sheep"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "07e10ab0-f18b-53e0-9bc4-9647e0be443d",
+  "category": "progression",
+  "rarity": "Common",
+  "totalThreshold": 10,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "a278b35c-297d-f144-8625-be5fe5d46143",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Dog toy",
+      "description": "Craft 1 stick",
+      "descriptionMultiple": "Craft %d sticks"
+    }
+  }
+}

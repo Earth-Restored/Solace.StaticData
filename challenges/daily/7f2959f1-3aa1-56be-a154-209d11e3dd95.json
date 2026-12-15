@@ -1,0 +1,19 @@
+{
+  "id": "7f2959f1-3aa1-56be-a154-209d11e3dd95",
+  "category": "progression",
+  "totalThreshold": 1,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "20dbd5fc-06b7-1aa1-5943-7ddaa2061e6a",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 40
+  },
+  "translations": {
+    "en_US": {
+      "title": "Tastes like chicken",
+      "description": "Cook 1 chicken",
+      "descriptionMultiple": "Cook %d chicken"
+    }
+  }
+}

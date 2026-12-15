@@ -1,0 +1,20 @@
+{
+  "id": "725e4733-f49a-5b77-9bd7-4d99bb87ef1e",
+  "category": "progression",
+  "rarity": "Uncommon",
+  "totalThreshold": 3,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "a2ff336f-5122-1736-c0d6-1556fe9d3e50",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 30
+  },
+  "translations": {
+    "en_US": {
+      "title": "Deep plates",
+      "description": "Craft 1 wooden bowl",
+      "descriptionMultiple": "Craft %d wooden bowls"
+    }
+  }
+}

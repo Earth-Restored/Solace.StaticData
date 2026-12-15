@@ -1,0 +1,20 @@
+{
+  "id": "794c9e1e-196d-5c8e-a323-dcf13477015c",
+  "category": "collection",
+  "rarity": "Uncommon",
+  "totalThreshold": 5,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "birch",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 30
+  },
+  "translations": {
+    "en_US": {
+      "title": "Stick factory",
+      "description": "Collect 1 birch tree",
+      "descriptionMultiple": "Collect %d birch trees"
+    }
+  }
+}

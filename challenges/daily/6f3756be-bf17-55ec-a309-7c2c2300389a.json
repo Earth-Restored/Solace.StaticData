@@ -1,0 +1,19 @@
+{
+  "id": "6f3756be-bf17-55ec-a309-7c2c2300389a",
+  "category": "collection",
+  "totalThreshold": 3,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "stone",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 40
+  },
+  "translations": {
+    "en_US": {
+      "title": "Rock collector",
+      "description": "Collect 1 stone tappable",
+      "descriptionMultiple": "Collect %d stone tappables"
+    }
+  }
+}

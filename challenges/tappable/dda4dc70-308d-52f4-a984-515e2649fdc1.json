@@ -1,0 +1,21 @@
+{
+  "id": "dda4dc70-308d-52f4-a984-515e2649fdc1",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 10,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "8765f3ca-41b4-455e-a8b6-81358e250ee1",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "The good stuff",
+      "description": "Smelt 1 iron ore into an ingot",
+      "descriptionMultiple": "Smelt %d iron ore into ingots"
+    }
+  }
+}

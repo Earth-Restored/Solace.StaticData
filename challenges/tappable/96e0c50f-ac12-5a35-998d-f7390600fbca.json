@@ -1,0 +1,20 @@
+{
+  "id": "96e0c50f-ac12-5a35-998d-f7390600fbca",
+  "category": "collection",
+  "rarity": "Uncommon",
+  "totalThreshold": 10,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": "d78d2bdc-766f-e977-f0fb-15edc49d01e9",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Arrow flights",
+      "description": "Collect 1 feather",
+      "descriptionMultiple": "Collect %d feathers"
+    }
+  }
+}

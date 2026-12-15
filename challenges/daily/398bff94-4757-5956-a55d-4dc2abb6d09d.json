@@ -1,0 +1,19 @@
+{
+  "id": "398bff94-4757-5956-a55d-4dc2abb6d09d",
+  "category": "collection",
+  "totalThreshold": 1,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": "805028aa-c421-2db9-c07b-0ac3592bed4e",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 30
+  },
+  "translations": {
+    "en_US": {
+      "title": "Baaaaaaaa",
+      "description": "Collect 1 sheep",
+      "descriptionMultiple": "Collect %d sheep"
+    }
+  }
+}

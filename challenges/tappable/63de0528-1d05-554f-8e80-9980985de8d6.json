@@ -1,0 +1,20 @@
+{
+  "id": "63de0528-1d05-554f-8e80-9980985de8d6",
+  "category": "progression",
+  "rarity": "Common",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "7f99f866-55e9-8c16-463d-33ec18ccf535",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Chopping stick",
+      "description": "Craft 1 wooden axe",
+      "descriptionMultiple": "Craft %d wooden axes"
+    }
+  }
+}

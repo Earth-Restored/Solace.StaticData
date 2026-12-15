@@ -1,0 +1,20 @@
+{
+  "id": "b1763d47-6ebb-522f-b4ec-833ac6802121",
+  "category": "collection",
+  "rarity": "Common",
+  "totalThreshold": 5,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": "bc372a72-d2d7-0bb8-12d0-8dea6635b6e4",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Cluck!",
+      "description": "Collect 1 chicken",
+      "descriptionMultiple": "Collect %d chickens"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "e7978099-6d08-51aa-a7d4-82376eb09f67",
+  "category": "completion",
+  "rarity": "Uncommon",
+  "totalThreshold": 5,
+  "objectiveType": "JournalItemUnlocked",
+  "objectiveTarget": null,
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Stickier book",
+      "description": "Add 1 item to the journal",
+      "descriptionMultiple": "Add %d items to the journal"
+    }
+  }
+}

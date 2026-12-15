@@ -1,0 +1,20 @@
+{
+  "id": "0edb7538-4c98-5bd4-ac9d-67c8d30434aa",
+  "category": "collection",
+  "rarity": "Common",
+  "totalThreshold": 10,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": null,
+  "objectiveMetadata": "leaves",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Ghillie suit",
+      "description": "Collect 1 leaves block",
+      "descriptionMultiple": "Collect %d leaves"
+    }
+  }
+}

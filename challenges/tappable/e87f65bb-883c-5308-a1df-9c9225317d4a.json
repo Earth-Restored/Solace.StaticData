@@ -1,0 +1,20 @@
+{
+  "id": "e87f65bb-883c-5308-a1df-9c9225317d4a",
+  "category": "building",
+  "rarity": "Common",
+  "totalThreshold": 25,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "6765082b-2c8a-a0e1-2943-516cb1567638",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 30
+  },
+  "translations": {
+    "en_US": {
+      "title": "Building blocks",
+      "description": "Smelt 1 stone",
+      "descriptionMultiple": "Smelt %d stone"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "f6a7484f-79a9-54b3-a4c9-e10c69bdf767",
+  "category": "progression",
+  "totalThreshold": 1,
+  "objectiveType": "UseBoost",
+  "objectiveTarget": null,
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 40
+  },
+  "translations": {
+    "en_US": {
+      "title": "Boost me up",
+      "description": "Use 1 boost",
+      "descriptionMultiple": "Use %d boosts"
+    }
+  }
+}

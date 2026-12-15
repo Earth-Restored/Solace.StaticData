@@ -1,0 +1,20 @@
+{
+  "id": "0508e57c-3939-5e2b-8409-d00c224ad37a",
+  "category": "progression",
+  "rarity": "Common",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "b6dd1cb9-cd05-4a90-ba32-7b18246dd5f1",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Digger stick",
+      "description": "Craft 1 wooden shovel",
+      "descriptionMultiple": "Craft %d wooden shovels"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "43a6ddbd-3af5-5430-9246-997bd5ef2558",
+  "category": "building",
+  "totalThreshold": 4,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "c2fead8a-3539-da39-047c-4c156c4438fe",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 30
+  },
+  "translations": {
+    "en_US": {
+      "title": "Bright light",
+      "description": "Craft 1 torch",
+      "descriptionMultiple": "Craft %d torches"
+    }
+  }
+}

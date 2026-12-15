@@ -1,0 +1,20 @@
+{
+  "id": "6861f129-9114-5497-b822-093266d7b62c",
+  "category": "progression",
+  "rarity": "Common",
+  "totalThreshold": 5,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "c6692b8d-e595-591a-bd8a-0f468df3af07",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 25
+  },
+  "translations": {
+    "en_US": {
+      "title": "Life saver",
+      "description": "Cook 1 porkchop",
+      "descriptionMultiple": "Cook %d porkchops"
+    }
+  }
+}

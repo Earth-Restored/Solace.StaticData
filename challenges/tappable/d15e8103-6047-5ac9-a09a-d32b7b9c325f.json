@@ -1,0 +1,21 @@
+{
+  "id": "d15e8103-6047-5ac9-a09a-d32b7b9c325f",
+  "category": "progression",
+  "rarity": "Epic",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "1eb4c044-716e-4a26-80f3-be2a7f30fe70",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 200,
+    "rubies": 15
+  },
+  "translations": {
+    "en_US": {
+      "title": "Wealthy warrior",
+      "description": "Craft 1 diamond sword",
+      "descriptionMultiple": "Craft %d diamond swords"
+    }
+  }
+}

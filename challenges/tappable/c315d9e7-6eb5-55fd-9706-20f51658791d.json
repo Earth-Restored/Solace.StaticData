@@ -1,0 +1,21 @@
+{
+  "id": "c315d9e7-6eb5-55fd-9706-20f51658791d",
+  "category": "progression",
+  "rarity": "Rare",
+  "totalThreshold": 5,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "1c548de0-92d4-3ba2-84d1-fc2671d388cb",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 75,
+    "rubies": 5
+  },
+  "translations": {
+    "en_US": {
+      "title": "For the piglins",
+      "description": "Smelt 1 gold ore into an ingot",
+      "descriptionMultiple": "Smelt %d gold ore into ingots"
+    }
+  }
+}

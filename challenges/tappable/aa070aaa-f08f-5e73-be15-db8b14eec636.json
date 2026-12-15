@@ -1,0 +1,20 @@
+{
+  "id": "aa070aaa-f08f-5e73-be15-db8b14eec636",
+  "category": "collection",
+  "rarity": "Uncommon",
+  "totalThreshold": 5,
+  "objectiveType": "TappableCollected",
+  "objectiveTarget": null,
+  "objectiveMetadata": "oak",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 30
+  },
+  "translations": {
+    "en_US": {
+      "title": "Spider sanctuary",
+      "description": "Collect 1 oak tree",
+      "descriptionMultiple": "Collect %d oak trees"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "deb02db7-81fd-57a0-b802-5564fd112bd3",
+  "category": "building",
+  "totalThreshold": 5,
+  "objectiveType": "SmeltItem",
+  "objectiveTarget": "527a2c40-7a49-221a-a136-37968becb2f1",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 40
+  },
+  "translations": {
+    "en_US": {
+      "title": "Window blocks",
+      "description": "Smelt 1 glass",
+      "descriptionMultiple": "Smelt %d glass"
+    }
+  }
+}

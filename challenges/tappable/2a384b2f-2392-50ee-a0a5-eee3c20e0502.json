@@ -1,0 +1,20 @@
+{
+  "id": "2a384b2f-2392-50ee-a0a5-eee3c20e0502",
+  "category": "building",
+  "rarity": "Uncommon",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": null,
+  "objectiveMetadata": "bed",
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 30
+  },
+  "translations": {
+    "en_US": {
+      "title": "No phantoms",
+      "description": "Craft 1 bed",
+      "descriptionMultiple": "Craft %d beds"
+    }
+  }
+}

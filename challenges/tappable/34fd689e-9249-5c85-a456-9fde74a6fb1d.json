@@ -1,0 +1,21 @@
+{
+  "id": "34fd689e-9249-5c85-a456-9fde74a6fb1d",
+  "category": "collection",
+  "rarity": "Epic",
+  "totalThreshold": 1,
+  "objectiveType": "CollectItem",
+  "objectiveTarget": "f842128f-0d24-142e-9326-fd15399d71a4",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 200,
+    "rubies": 15
+  },
+  "translations": {
+    "en_US": {
+      "title": "Mud connoisseur",
+      "description": "Collect 1 muddy pig",
+      "descriptionMultiple": "Collect %d muddy pigs"
+    }
+  }
+}

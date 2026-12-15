@@ -1,0 +1,20 @@
+{
+  "id": "6b3aa812-f049-53e0-a182-98e3afa6fba5",
+  "category": "progression",
+  "rarity": "Uncommon",
+  "totalThreshold": 1,
+  "objectiveType": "CraftItem",
+  "objectiveTarget": "4116dc9b-47b4-4497-a3c7-7b69685b350c",
+  "objectiveMetadata": null,
+  "weight": 1,
+  "rewards": {
+    "experiencePoints": 50
+  },
+  "translations": {
+    "en_US": {
+      "title": "Stone gardener",
+      "description": "Craft 1 stone hoe",
+      "descriptionMultiple": "Craft %d stone hoes"
+    }
+  }
+}
