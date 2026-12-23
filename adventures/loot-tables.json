@@ -1,0 +1,72 @@
+{
+  "COMMON": {
+    "minXp": 100,
+    "maxXp": 200,
+    "minRubies": 1,
+    "maxRubies": 2,
+    "itemPools": [],
+    "crystalDropChance": 0.5,
+    "crystalWeights": {
+      "COMMON": 70,
+      "UNCOMMON": 30
+    }
+  },
+  "UNCOMMON": {
+    "minXp": 200,
+    "maxXp": 350,
+    "minRubies": 2,
+    "maxRubies": 4,
+    "itemPools": [],
+    "crystalDropChance": 0.5,
+    "crystalWeights": {
+      "UNCOMMON": 70,
+      "RARE": 30
+    }
+  },
+  "RARE": {
+    "minXp": 350,
+    "maxXp": 550,
+    "minRubies": 4,
+    "maxRubies": 6,
+    "itemPools": [],
+    "crystalDropChance": 0.5,
+    "crystalWeights": {
+      "RARE": 70,
+      "EPIC": 30
+    }
+  },
+  "EPIC": {
+    "minXp": 550,
+    "maxXp": 800,
+    "minRubies": 6,
+    "maxRubies": 10,
+    "itemPools": [],
+    "crystalDropChance": 0.5,
+    "crystalWeights": {
+      "EPIC": 70,
+      "LEGENDARY": 30
+    }
+  },
+  "LEGENDARY": {
+    "minXp": 800,
+    "maxXp": 1200,
+    "minRubies": 10,
+    "maxRubies": 15,
+    "itemPools": [],
+    "crystalDropChance": 0.5,
+    "crystalWeights": {
+      "LEGENDARY": 100
+    }
+  },
+  "OOBE": {
+    "minXp": 100,
+    "maxXp": 150,
+    "minRubies": 1,
+    "maxRubies": 2,
+    "itemPools": [],
+    "crystalDropChance": 1.0,
+    "crystalWeights": {
+      "COMMON": 100
+    }
+  }
+}

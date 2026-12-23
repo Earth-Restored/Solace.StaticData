@@ -1,41 +1,16 @@
 {
   "minCount": 1,
-  "maxCount": 1,
-  "minSpawnDelayMs": 0,
-  "maxSpawnDelayMs": 30000,
-  "minDurationMs": 600000,
-  "maxDurationMs": 900000,
-  "chancePerSpawnCycle": 4,
-  "crystalTypes": [
-    {
-      "folder": "common",
-      "icon": "minecraft:adventure_crystal_common",
-      "rarity": "COMMON",
-      "pickWeight": 100
-    },
-    {
-      "folder": "uncommon",
-      "icon": "minecraft:adventure_crystal_uncommon",
-      "rarity": "UNCOMMON",
-      "pickWeight": 50
-    },
-    {
-      "folder": "rare",
-      "icon": "minecraft:adventure_crystal_rare",
-      "rarity": "RARE",
-      "pickWeight": 20
-    },
-    {
-      "folder": "epic",
-      "icon": "minecraft:adventure_crystal_epic",
-      "rarity": "EPIC",
-      "pickWeight": 8
-    },
-    {
-      "folder": "legendary",
-      "icon": "minecraft:adventure_crystal_legendary",
-      "rarity": "LEGENDARY",
-      "pickWeight": 2
-    }
-  ]
+  "maxCount": 3,
+  "chancePerSpawnCycle": 50,
+  "minSpawnDelayMs": 60000,
+  "maxSpawnDelayMs": 300000,
+  "minDurationMs": 900000,
+  "maxDurationMs": 1800000,
+  "rarityWeights": {
+    "COMMON": 50,
+    "UNCOMMON": 30,
+    "RARE": 15,
+    "EPIC": 4,
+    "LEGENDARY": 1
+  }
 }
