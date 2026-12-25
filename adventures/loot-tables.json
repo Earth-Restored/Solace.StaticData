@@ -1,0 +1,2591 @@
+{
+  "COMMON": {
+    "minXp": 100,
+    "maxXp": 200,
+    "minRubies": 1,
+    "maxRubies": 2,
+    "itemPools": [
+      {
+        "rolls": 2,
+        "entries": [
+          {
+            "itemId": "7f99f866-55e9-8c16-463d-33ec18ccf535",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 58
+          },
+          {
+            "itemId": "79c98155-b1d5-13e0-ac5d-a8c3c9a48d83",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 35
+          },
+          {
+            "itemId": "c2fdbc1c-60ab-396c-22a8-d9a3df37555e",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 38
+          },
+          {
+            "itemId": "74b80b10-4980-b079-5b4f-5f5051477cce",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 20
+          },
+          {
+            "itemId": "b6dd1cb9-cd05-4a90-ba32-7b18246dd5f1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "64db15cc-5620-3b5e-22b3-11ceab6a776b",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 19
+          },
+          {
+            "itemId": "84aaf925-dbe5-f122-9139-08098789e4f8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 39
+          },
+          {
+            "itemId": "a3ffe4bd-2a20-3f4e-cbae-64883ee7bfd3",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 6
+          },
+          {
+            "itemId": "b13ff23c-7c39-c14e-c04f-61f43fe55570",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "bd3db2c5-1dbd-8f99-9064-4547590523ef",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "290f92ba-1541-8bd2-97dd-eb7f233031b8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 21
+          },
+          {
+            "itemId": "8e15a09c-0eb3-a84d-781e-b9b14ab71f9e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "d129857c-2182-ed2e-a42e-5857d527f456",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "01eb6e48-c264-8670-e4fe-eb3d84b38083",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 15
+          },
+          {
+            "itemId": "16efd285-2ece-c1cf-9b31-632c8958e482",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 19
+          },
+          {
+            "itemId": "f4303405-3ff8-690c-104f-e7c42fe35c9d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 20
+          },
+          {
+            "itemId": "cd132152-9966-4050-904e-6ae6ffb885bb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "c2fead8a-3539-da39-047c-4c156c4438fe",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 17
+          },
+          {
+            "itemId": "cd621b71-a549-6751-24a1-41d60618e759",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 22
+          },
+          {
+            "itemId": "e5a9653f-62bf-1782-cc4c-4deafd4ab098",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 33
+          },
+          {
+            "itemId": "538fb01a-61f7-9513-d991-a416641ae037",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 21
+          },
+          {
+            "itemId": "37fd2847-31d3-37f4-2bbc-d29752ef5405",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 27
+          },
+          {
+            "itemId": "a3435b17-e552-4390-8853-908b24dbba6c",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 26
+          },
+          {
+            "itemId": "fabec585-3c93-49c4-0ec5-4184cb24cbc7",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 12
+          },
+          {
+            "itemId": "ba92ca3d-6afb-f37c-a71f-b85f0c5b9c24",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 25
+          },
+          {
+            "itemId": "c409783a-8f32-fa9f-1026-54bbaaaedc38",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 12
+          },
+          {
+            "itemId": "18f14347-4294-ec5a-9d47-62b8791084ac",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 7
+          },
+          {
+            "itemId": "c14fc209-f280-bccc-bb4a-6c2a3fc71abc",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 19
+          },
+          {
+            "itemId": "f67bacad-40aa-b7bc-0a53-629aed2b3ae0",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 36
+          },
+          {
+            "itemId": "04b60854-7133-be6c-caeb-3ab7919b8a62",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 34
+          },
+          {
+            "itemId": "00aaa165-3797-13f6-a8d1-6d5449316e15",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "21959c50-9406-299c-f8ad-5300052eb31b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "730573d1-ba59-4fd4-89e0-85d4647466c2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "20dbd5fc-06b7-1aa1-5943-7ddaa2061e6a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "c6692b8d-e595-591a-bd8a-0f468df3af07",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 20
+          },
+          {
+            "itemId": "f9a704a1-853d-4afd-92f5-285fb2aa2039",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 28
+          },
+          {
+            "itemId": "81afb63a-be28-0e12-47d0-e2eba32e1365",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "713ddf6c-1163-3ac3-9ab3-315dc18fb9ca",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "06b9a70e-2456-10e9-f241-22f31a9f43e1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 14
+          },
+          {
+            "itemId": "9a0b3501-a1db-0d8c-b04a-f82a9d9d8c72",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 9
+          },
+          {
+            "itemId": "0d78acb3-3dc9-bbc4-01ae-8b10c76867f9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "ea7306fa-9dd0-897f-d1a8-2529521cd5f2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 5
+          },
+          {
+            "itemId": "12c4d89a-1d8f-664e-3918-4331a63a39ec",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 7
+          },
+          {
+            "itemId": "73bbd3e1-7346-4eea-ab84-2baaca4fef53",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "a1aaafc1-3fe0-118d-15f7-1edec233ce78",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 20
+          },
+          {
+            "itemId": "5f1a3136-2f8b-e960-2dbe-62b292b4b8c2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "bbba2027-8d33-bcce-535c-79ea94c22cee",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 20
+          },
+          {
+            "itemId": "bc7973d3-488f-54a0-3f59-93285b2fda7f",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 11
+          },
+          {
+            "itemId": "04eafeb1-0eff-f85e-9ac9-ea6c69024035",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 35
+          },
+          {
+            "itemId": "285b1cdb-23bc-4cc0-83e2-361f90ac3dd7",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "7ce55883-65c3-faa7-cbb8-9f2d872146a7",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 22
+          },
+          {
+            "itemId": "bfa1ceb6-2ec2-24b0-f664-2b34bdf923bb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 10
+          },
+          {
+            "itemId": "4116dc9b-47b4-4497-a3c7-7b69685b350c",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "d78d2bdc-766f-e977-f0fb-15edc49d01e9",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 24
+          },
+          {
+            "itemId": "67223b6d-9de0-f2a5-25ab-1be09c7ef7ef",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "815afac8-1606-7013-a2aa-1ccb6cf74de3",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 25
+          },
+          {
+            "itemId": "b1bae897-bbe3-226e-b28f-6f94fcbda4db",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 13
+          },
+          {
+            "itemId": "a2ff336f-5122-1736-c0d6-1556fe9d3e50",
+            "minCount": 2,
+            "maxCount": 3,
+            "weight": 8
+          },
+          {
+            "itemId": "9b925673-d56d-435f-4728-0790727b33d3",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 16
+          },
+          {
+            "itemId": "09d5e6ff-3d69-d7b9-d74b-6ca796881c74",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "950c6bb0-eb0d-cb50-a579-f0916dd30ac4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 16
+          },
+          {
+            "itemId": "a5a48e3f-4df6-5100-aa95-e81b3273ecd2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "c290939b-a19f-c3c6-d310-b34fee81bd56",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 5
+          },
+          {
+            "itemId": "b99f2db1-bb67-0fca-6f3b-85cccda6bfe9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 26
+          },
+          {
+            "itemId": "135f3b43-2404-31ba-e51a-d8f14eb76d1e",
+            "minCount": 2,
+            "maxCount": 3,
+            "weight": 23
+          },
+          {
+            "itemId": "913156b3-c545-a8a1-8dec-0df0095af863",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 11
+          },
+          {
+            "itemId": "332466c8-2358-4fca-b0b2-9949b63ca5fb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 26
+          }
+        ]
+      }
+    ],
+    "crystalDropChance": 1.0,
+    "crystalWeights": {
+      "COMMON": 844,
+      "UNCOMMON": 156
+    }
+  },
+  "UNCOMMON": {
+    "minXp": 200,
+    "maxXp": 350,
+    "minRubies": 2,
+    "maxRubies": 4,
+    "itemPools": [
+      {
+        "rolls": 2,
+        "entries": [
+          {
+            "itemId": "9fca899c-6764-c9da-5e6b-47db6305aac9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 38
+          },
+          {
+            "itemId": "db79d00e-4d38-645e-a015-5da494b50156",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "20dbd5fc-06b7-1aa1-5943-7ddaa2061e6a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 48
+          },
+          {
+            "itemId": "adbdd36c-4e8c-43b9-99c5-be17c1a56761",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 36
+          },
+          {
+            "itemId": "6f5ef528-c271-e8cf-28df-8ac0654aed47",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "84aaf925-dbe5-f122-9139-08098789e4f8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 44
+          },
+          {
+            "itemId": "ba92ca3d-6afb-f37c-a71f-b85f0c5b9c24",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "d78d2bdc-766f-e977-f0fb-15edc49d01e9",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 29
+          },
+          {
+            "itemId": "c0589660-aa65-740c-f0c9-08349929460a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 22
+          },
+          {
+            "itemId": "dc7d81d0-0ca0-8d0e-818d-4f4d0d72a971",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "65e4db5b-ec63-0fa1-318b-ae1c5e604c22",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "5d64119b-e9ae-6666-62d6-c6772ea41531",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 45
+          },
+          {
+            "itemId": "ea389d44-f530-3443-440c-d9c0bc89f53b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 7
+          },
+          {
+            "itemId": "7280762e-1051-f81e-18e9-1054b6216fd3",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 20
+          },
+          {
+            "itemId": "250b2d5d-685e-c75e-e2f3-6b922ce318d0",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 25
+          },
+          {
+            "itemId": "36e0ec59-ab45-e654-c5e4-9bda569ea3b7",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 26
+          },
+          {
+            "itemId": "290f92ba-1541-8bd2-97dd-eb7f233031b8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "aa27137d-eb9f-473b-290e-2b8467add1c4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "c290939b-a19f-c3c6-d310-b34fee81bd56",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 14
+          },
+          {
+            "itemId": "b6c38658-3dd1-5e14-1ffd-956c4bb4348b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 21
+          },
+          {
+            "itemId": "a06bf8c7-f350-1a55-ee58-f50dac614b34",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "1c237665-1c0f-6216-c25f-6ebaa7a52af6",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "bd180107-9041-75ce-54ee-4489bd84d07f",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "881dc57f-051e-e292-7b18-59a6bf9c1107",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 43
+          },
+          {
+            "itemId": "3a8a26e9-358e-acde-5154-651f4d13a1e5",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 23
+          },
+          {
+            "itemId": "81afb63a-be28-0e12-47d0-e2eba32e1365",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 38
+          },
+          {
+            "itemId": "111637af-d42d-133c-cefe-184442d230ca",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 44
+          },
+          {
+            "itemId": "2ac19db3-1394-f4a2-6d47-8102ff4b73e9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "cc92a51e-e8a0-b0b8-d81d-3dbc7f25a8e8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 13
+          },
+          {
+            "itemId": "c44c331a-962f-19df-16a5-ff4bcc03722d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "8765f3ca-41b4-455e-a8b6-81358e250ee1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "bd3db2c5-1dbd-8f99-9064-4547590523ef",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 41
+          },
+          {
+            "itemId": "96c15281-3347-1b4e-b464-4613d4047bba",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "7c116cfd-5d87-4d1f-b27c-25b6e1399033",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "ab5e5e1e-1b73-9ba0-0e6b-2d5051585e69",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 18
+          },
+          {
+            "itemId": "5f0ada46-8ea4-d3da-efde-bacee07f98c7",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "c6692b8d-e595-591a-bd8a-0f468df3af07",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "a0b5b0cb-a71f-2889-c3f4-e4558ffaf30c",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "a8a7d0e5-e606-648d-32cc-4387faa63f70",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "cd621b71-a549-6751-24a1-41d60618e759",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 44
+          },
+          {
+            "itemId": "c3a5c83b-9c0f-275a-b101-bc0ae6d32e1e",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 22
+          },
+          {
+            "itemId": "b2972abc-bf65-8b19-aaa9-a67732e6923e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 50
+          },
+          {
+            "itemId": "fabec585-3c93-49c4-0ec5-4184cb24cbc7",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 34
+          },
+          {
+            "itemId": "fb0cc5c4-f6a9-4f60-a37f-be521d1bcafc",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "8fc68864-b1fa-eb75-662a-6f698c642dfc",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 28
+          },
+          {
+            "itemId": "55d8cf9b-27a2-b059-2697-6084be68304e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 10
+          },
+          {
+            "itemId": "6ced55c4-601a-43a7-a7db-cc5cc354d406",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 21
+          },
+          {
+            "itemId": "18f14347-4294-ec5a-9d47-62b8791084ac",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 16
+          },
+          {
+            "itemId": "c14ba849-ef0b-6b26-cfeb-f6b7c6cc7d00",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 30
+          },
+          {
+            "itemId": "595660a4-85b5-ac91-45be-ded273457fe4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "04b60854-7133-be6c-caeb-3ab7919b8a62",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 28
+          },
+          {
+            "itemId": "6040742d-0d46-8fd9-062c-b36470ba2030",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "14a85d17-620d-907c-e76e-303c0ed719be",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 35
+          },
+          {
+            "itemId": "13a8341a-ef9e-ecdb-5400-27eaddd85c37",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "33ed746f-7115-d1b5-1a47-056422800c5d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 20
+          },
+          {
+            "itemId": "c55740e4-2c67-ddd1-a9bc-ee4aef35602c",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "706e6a56-816f-5b91-d7f9-efbf17455cb9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "c409783a-8f32-fa9f-1026-54bbaaaedc38",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "ae6efe59-cc9c-61c0-0ac3-25c93a11138e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "913156b3-c545-a8a1-8dec-0df0095af863",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 34
+          },
+          {
+            "itemId": "06b9a70e-2456-10e9-f241-22f31a9f43e1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "75875fbb-9615-41da-9a04-5a1d290513b5",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 22
+          },
+          {
+            "itemId": "613f036b-44d1-3107-8d47-de63bb796f8b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 11
+          },
+          {
+            "itemId": "7411f28b-5ea9-ce1e-46d4-e1f31ec4b0fe",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 23
+          },
+          {
+            "itemId": "32932f8e-56cb-9a0d-8c52-6c91b254068a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "e7c7f2ff-4233-0824-5d87-3344c9082616",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 16
+          },
+          {
+            "itemId": "b1ec391b-2f3c-dd99-cfff-4bee68b01146",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 36
+          },
+          {
+            "itemId": "bc7973d3-488f-54a0-3f59-93285b2fda7f",
+            "minCount": 4,
+            "maxCount": 6,
+            "weight": 6
+          },
+          {
+            "itemId": "fd595ab4-a2c8-b278-caf7-91021fd32811",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 38
+          },
+          {
+            "itemId": "f00bc1de-33b7-9420-6638-8c6753f71643",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 11
+          },
+          {
+            "itemId": "6116b348-0b54-d20f-ac3a-09d285ea5dc5",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "37fd2847-31d3-37f4-2bbc-d29752ef5405",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 27
+          },
+          {
+            "itemId": "e6e669cd-4fb6-dd0f-8eee-1644b53c3eaf",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 10
+          },
+          {
+            "itemId": "6194f06e-2462-25e0-0710-f1f39d7e1680",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 12
+          },
+          {
+            "itemId": "c0e40829-fb2a-1fa3-4513-818bbfccac1a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 13
+          }
+        ]
+      }
+    ],
+    "crystalDropChance": 1.0,
+    "crystalWeights": {
+      "UNCOMMON": 937,
+      "RARE": 63
+    }
+  },
+  "RARE": {
+    "minXp": 350,
+    "maxXp": 550,
+    "minRubies": 4,
+    "maxRubies": 6,
+    "itemPools": [
+      {
+        "rolls": 3,
+        "entries": [
+          {
+            "itemId": "9fca899c-6764-c9da-5e6b-47db6305aac9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 64
+          },
+          {
+            "itemId": "84aaf925-dbe5-f122-9139-08098789e4f8",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 89
+          },
+          {
+            "itemId": "7411f28b-5ea9-ce1e-46d4-e1f31ec4b0fe",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 32
+          },
+          {
+            "itemId": "0d494b76-58cd-4744-aa3e-affe0e4ebb87",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "ae6efe59-cc9c-61c0-0ac3-25c93a11138e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 38
+          },
+          {
+            "itemId": "c14ba849-ef0b-6b26-cfeb-f6b7c6cc7d00",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 50
+          },
+          {
+            "itemId": "b6c38658-3dd1-5e14-1ffd-956c4bb4348b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "b2972abc-bf65-8b19-aaa9-a67732e6923e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 77
+          },
+          {
+            "itemId": "e6e669cd-4fb6-dd0f-8eee-1644b53c3eaf",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 27
+          },
+          {
+            "itemId": "06b9a70e-2456-10e9-f241-22f31a9f43e1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "6f5ef528-c271-e8cf-28df-8ac0654aed47",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 62
+          },
+          {
+            "itemId": "4754dd83-4a0b-41d5-aaa5-8be886d93629",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 37
+          },
+          {
+            "itemId": "c0e40829-fb2a-1fa3-4513-818bbfccac1a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "13062bb3-f148-7ede-deee-f3e550e8c8b2",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 53
+          },
+          {
+            "itemId": "aa27137d-eb9f-473b-290e-2b8467add1c4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "0014bea1-1588-fed5-16e1-9ae3a6983e5c",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 78
+          },
+          {
+            "itemId": "837f079f-1257-486a-9ef1-b910da677981",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 38
+          },
+          {
+            "itemId": "19177297-160a-0b9d-4b51-5ff0d927e44e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 61
+          },
+          {
+            "itemId": "98d448b8-4f4c-7470-db01-e5f8b1e065e5",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 19
+          },
+          {
+            "itemId": "8130deac-949a-4016-f7f2-e5dad0df7018",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "96c15281-3347-1b4e-b464-4613d4047bba",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 28
+          },
+          {
+            "itemId": "d3165763-3ea0-7817-3370-049ba0cc545a",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 28
+          },
+          {
+            "itemId": "35b47e30-d3c5-79b7-dee4-146e6098f422",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 70
+          },
+          {
+            "itemId": "1c548de0-92d4-3ba2-84d1-fc2671d388cb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "cc92a51e-e8a0-b0b8-d81d-3dbc7f25a8e8",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 25
+          },
+          {
+            "itemId": "2f493be1-b5d5-547a-b991-cf30a9f1e99a",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 54
+          },
+          {
+            "itemId": "81afb63a-be28-0e12-47d0-e2eba32e1365",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 68
+          },
+          {
+            "itemId": "c44c331a-962f-19df-16a5-ff4bcc03722d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 59
+          },
+          {
+            "itemId": "36e0ec59-ab45-e654-c5e4-9bda569ea3b7",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 48
+          },
+          {
+            "itemId": "f00bc1de-33b7-9420-6638-8c6753f71643",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 35
+          },
+          {
+            "itemId": "ea389d44-f530-3443-440c-d9c0bc89f53b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 11
+          },
+          {
+            "itemId": "706e6a56-816f-5b91-d7f9-efbf17455cb9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "78c319d2-dcaf-6742-fffc-01a8e969a06a",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 77
+          },
+          {
+            "itemId": "55d8cf9b-27a2-b059-2697-6084be68304e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 34
+          },
+          {
+            "itemId": "33ed746f-7115-d1b5-1a47-056422800c5d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "198e4b14-f7e1-1f8a-2a8d-9055d5a7697d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "1d4db1f9-f350-44ad-b19c-87fd57ac4ae1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 34
+          },
+          {
+            "itemId": "c0589660-aa65-740c-f0c9-08349929460a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 35
+          },
+          {
+            "itemId": "07e88c0d-1bc5-dc66-9121-8be6f437ec30",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "bc7973d3-488f-54a0-3f59-93285b2fda7f",
+            "minCount": 6,
+            "maxCount": 8,
+            "weight": 16
+          },
+          {
+            "itemId": "595660a4-85b5-ac91-45be-ded273457fe4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 41
+          },
+          {
+            "itemId": "a1c6f586-c60c-929c-276d-bf24f0e174d1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 34
+          },
+          {
+            "itemId": "9daf4912-7cd2-172d-6d1b-aa4bd3fc8319",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "c409783a-8f32-fa9f-1026-54bbaaaedc38",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 40
+          },
+          {
+            "itemId": "42431c81-8c9e-87c5-6a3d-47344931df53",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "fabec585-3c93-49c4-0ec5-4184cb24cbc7",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 59
+          },
+          {
+            "itemId": "f274c113-0017-4eb7-bf29-fceb6373a2d3",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 36
+          },
+          {
+            "itemId": "7d5dd2a0-c2ba-d663-de2f-14843c88b383",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "07d29b57-cba3-71de-5a3f-3ea5752fdb6e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "8c88d2c8-e0e0-5798-5d0b-b828c96fdf63",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 10
+          },
+          {
+            "itemId": "081a1c01-f504-40b4-b7d0-59d9f8c4d918",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 4
+          },
+          {
+            "itemId": "ab5e5e1e-1b73-9ba0-0e6b-2d5051585e69",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 28
+          },
+          {
+            "itemId": "f998cbd3-433a-db65-8707-0a160bdd63ee",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 65
+          },
+          {
+            "itemId": "c3a5c83b-9c0f-275a-b101-bc0ae6d32e1e",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 49
+          },
+          {
+            "itemId": "c290939b-a19f-c3c6-d310-b34fee81bd56",
+            "minCount": 2,
+            "maxCount": 7,
+            "weight": 14
+          },
+          {
+            "itemId": "e7c7f2ff-4233-0824-5d87-3344c9082616",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "250b2d5d-685e-c75e-e2f3-6b922ce318d0",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 28
+          },
+          {
+            "itemId": "b584305e-7ff3-54b9-af7d-7e9c07c890d1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "7a97f4f8-21f5-4e65-1e8f-69c1251cf9d9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "fd595ab4-a2c8-b278-caf7-91021fd32811",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 56
+          },
+          {
+            "itemId": "3f473106-d0c3-4f44-9db9-ace843e3a11a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 2
+          },
+          {
+            "itemId": "b168485f-dd72-4c6a-af04-46858c42d8a1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 13
+          },
+          {
+            "itemId": "6116b348-0b54-d20f-ac3a-09d285ea5dc5",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 27
+          },
+          {
+            "itemId": "32932f8e-56cb-9a0d-8c52-6c91b254068a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "1eb4c044-716e-4a26-80f3-be2a7f30fe70",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "itemId": "85a279d4-d403-4487-d96d-17a91604e638",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 7
+          },
+          {
+            "itemId": "fb867518-05b7-497f-afbc-5b88a490469b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 1
+          },
+          {
+            "itemId": "18f14347-4294-ec5a-9d47-62b8791084ac",
+            "minCount": 4,
+            "maxCount": 6,
+            "weight": 10
+          },
+          {
+            "itemId": "bda92a47-adde-2188-0c18-2f091958bf34",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 3
+          },
+          {
+            "itemId": "ab316728-9922-430c-808b-ff3b6e3cd00a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 2
+          },
+          {
+            "itemId": "408bb17b-da92-0cea-7496-ee01c6a542d7",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 2
+          }
+        ]
+      }
+    ],
+    "crystalDropChance": 1.0,
+    "crystalWeights": {
+      "RARE": 965,
+      "EPIC": 35
+    }
+  },
+  "EPIC": {
+    "minXp": 550,
+    "maxXp": 800,
+    "minRubies": 6,
+    "maxRubies": 10,
+    "itemPools": [
+      {
+        "rolls": 3,
+        "entries": [
+          {
+            "itemId": "6f5ef528-c271-e8cf-28df-8ac0654aed47",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 74
+          },
+          {
+            "itemId": "7a97f4f8-21f5-4e65-1e8f-69c1251cf9d9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 25
+          },
+          {
+            "itemId": "19177297-160a-0b9d-4b51-5ff0d927e44e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 87
+          },
+          {
+            "itemId": "3f473106-d0c3-4f44-9db9-ace843e3a11a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 16
+          },
+          {
+            "itemId": "198e4b14-f7e1-1f8a-2a8d-9055d5a7697d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 68
+          },
+          {
+            "itemId": "9fca899c-6764-c9da-5e6b-47db6305aac9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 68
+          },
+          {
+            "itemId": "c0e40829-fb2a-1fa3-4513-818bbfccac1a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 20
+          },
+          {
+            "itemId": "f00bc1de-33b7-9420-6638-8c6753f71643",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "b2972abc-bf65-8b19-aaa9-a67732e6923e",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 78
+          },
+          {
+            "itemId": "07d29b57-cba3-71de-5a3f-3ea5752fdb6e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 62
+          },
+          {
+            "itemId": "f4303405-3ff8-690c-104f-e7c42fe35c9d",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 17
+          },
+          {
+            "itemId": "706e6a56-816f-5b91-d7f9-efbf17455cb9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "b6c38658-3dd1-5e14-1ffd-956c4bb4348b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "fd595ab4-a2c8-b278-caf7-91021fd32811",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 45
+          },
+          {
+            "itemId": "33ed746f-7115-d1b5-1a47-056422800c5d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "c0589660-aa65-740c-f0c9-08349929460a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "2f493be1-b5d5-547a-b991-cf30a9f1e99a",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 53
+          },
+          {
+            "itemId": "fabec585-3c93-49c4-0ec5-4184cb24cbc7",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 81
+          },
+          {
+            "itemId": "7d5dd2a0-c2ba-d663-de2f-14843c88b383",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "42431c81-8c9e-87c5-6a3d-47344931df53",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 77
+          },
+          {
+            "itemId": "837f079f-1257-486a-9ef1-b910da677981",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "081a1c01-f504-40b4-b7d0-59d9f8c4d918",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 16
+          },
+          {
+            "itemId": "a1c6f586-c60c-929c-276d-bf24f0e174d1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "6116b348-0b54-d20f-ac3a-09d285ea5dc5",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "4754dd83-4a0b-41d5-aaa5-8be886d93629",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "96c15281-3347-1b4e-b464-4613d4047bba",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 44
+          },
+          {
+            "itemId": "0d494b76-58cd-4744-aa3e-affe0e4ebb87",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 35
+          },
+          {
+            "itemId": "fb867518-05b7-497f-afbc-5b88a490469b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "1eb4c044-716e-4a26-80f3-be2a7f30fe70",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 13
+          },
+          {
+            "itemId": "7411f28b-5ea9-ce1e-46d4-e1f31ec4b0fe",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "36e0ec59-ab45-e654-c5e4-9bda569ea3b7",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 50
+          },
+          {
+            "itemId": "18f14347-4294-ec5a-9d47-62b8791084ac",
+            "minCount": 3,
+            "maxCount": 6,
+            "weight": 18
+          },
+          {
+            "itemId": "aa27137d-eb9f-473b-290e-2b8467add1c4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "bc7973d3-488f-54a0-3f59-93285b2fda7f",
+            "minCount": 6,
+            "maxCount": 8,
+            "weight": 9
+          },
+          {
+            "itemId": "81afb63a-be28-0e12-47d0-e2eba32e1365",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 101
+          },
+          {
+            "itemId": "1d4db1f9-f350-44ad-b19c-87fd57ac4ae1",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 34
+          },
+          {
+            "itemId": "06b9a70e-2456-10e9-f241-22f31a9f43e1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 40
+          },
+          {
+            "itemId": "b584305e-7ff3-54b9-af7d-7e9c07c890d1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "c409783a-8f32-fa9f-1026-54bbaaaedc38",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "bda92a47-adde-2188-0c18-2f091958bf34",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 8
+          },
+          {
+            "itemId": "c14ba849-ef0b-6b26-cfeb-f6b7c6cc7d00",
+            "minCount": 1,
+            "maxCount": 4,
+            "weight": 51
+          },
+          {
+            "itemId": "13062bb3-f148-7ede-deee-f3e550e8c8b2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 56
+          },
+          {
+            "itemId": "250b2d5d-685e-c75e-e2f3-6b922ce318d0",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "ea389d44-f530-3443-440c-d9c0bc89f53b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 13
+          },
+          {
+            "itemId": "b168485f-dd72-4c6a-af04-46858c42d8a1",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 26
+          },
+          {
+            "itemId": "84aaf925-dbe5-f122-9139-08098789e4f8",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 82
+          },
+          {
+            "itemId": "f274c113-0017-4eb7-bf29-fceb6373a2d3",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "0014bea1-1588-fed5-16e1-9ae3a6983e5c",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 58
+          },
+          {
+            "itemId": "c290939b-a19f-c3c6-d310-b34fee81bd56",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 22
+          },
+          {
+            "itemId": "ae6efe59-cc9c-61c0-0ac3-25c93a11138e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 38
+          },
+          {
+            "itemId": "f998cbd3-433a-db65-8707-0a160bdd63ee",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 60
+          },
+          {
+            "itemId": "1c548de0-92d4-3ba2-84d1-fc2671d388cb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "ab5e5e1e-1b73-9ba0-0e6b-2d5051585e69",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 22
+          },
+          {
+            "itemId": "85a279d4-d403-4487-d96d-17a91604e638",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "595660a4-85b5-ac91-45be-ded273457fe4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "32932f8e-56cb-9a0d-8c52-6c91b254068a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "cc92a51e-e8a0-b0b8-d81d-3dbc7f25a8e8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 23
+          },
+          {
+            "itemId": "e6e669cd-4fb6-dd0f-8eee-1644b53c3eaf",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "408bb17b-da92-0cea-7496-ee01c6a542d7",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 11
+          },
+          {
+            "itemId": "e7c7f2ff-4233-0824-5d87-3344c9082616",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 26
+          },
+          {
+            "itemId": "ab316728-9922-430c-808b-ff3b6e3cd00a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "d3165763-3ea0-7817-3370-049ba0cc545a",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 20
+          },
+          {
+            "itemId": "98d448b8-4f4c-7470-db01-e5f8b1e065e5",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 13
+          },
+          {
+            "itemId": "55d8cf9b-27a2-b059-2697-6084be68304e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "9daf4912-7cd2-172d-6d1b-aa4bd3fc8319",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "8130deac-949a-4016-f7f2-e5dad0df7018",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "07e88c0d-1bc5-dc66-9121-8be6f437ec30",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 34
+          }
+        ]
+      }
+    ],
+    "crystalDropChance": 1.0,
+    "crystalWeights": {
+      "EPIC": 1000
+    }
+  },
+  "LEGENDARY": {
+    "minXp": 800,
+    "maxXp": 1200,
+    "minRubies": 10,
+    "maxRubies": 15,
+    "itemPools": [
+      {
+        "rolls": 4,
+        "entries": [
+          {
+            "itemId": "6f5ef528-c271-e8cf-28df-8ac0654aed47",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 74
+          },
+          {
+            "itemId": "7a97f4f8-21f5-4e65-1e8f-69c1251cf9d9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 25
+          },
+          {
+            "itemId": "19177297-160a-0b9d-4b51-5ff0d927e44e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 87
+          },
+          {
+            "itemId": "3f473106-d0c3-4f44-9db9-ace843e3a11a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 16
+          },
+          {
+            "itemId": "198e4b14-f7e1-1f8a-2a8d-9055d5a7697d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 68
+          },
+          {
+            "itemId": "9fca899c-6764-c9da-5e6b-47db6305aac9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 68
+          },
+          {
+            "itemId": "c0e40829-fb2a-1fa3-4513-818bbfccac1a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 20
+          },
+          {
+            "itemId": "f00bc1de-33b7-9420-6638-8c6753f71643",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "b2972abc-bf65-8b19-aaa9-a67732e6923e",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 78
+          },
+          {
+            "itemId": "07d29b57-cba3-71de-5a3f-3ea5752fdb6e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 62
+          },
+          {
+            "itemId": "f4303405-3ff8-690c-104f-e7c42fe35c9d",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 17
+          },
+          {
+            "itemId": "706e6a56-816f-5b91-d7f9-efbf17455cb9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "b6c38658-3dd1-5e14-1ffd-956c4bb4348b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "fd595ab4-a2c8-b278-caf7-91021fd32811",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 45
+          },
+          {
+            "itemId": "33ed746f-7115-d1b5-1a47-056422800c5d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 37
+          },
+          {
+            "itemId": "c0589660-aa65-740c-f0c9-08349929460a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "2f493be1-b5d5-547a-b991-cf30a9f1e99a",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 53
+          },
+          {
+            "itemId": "fabec585-3c93-49c4-0ec5-4184cb24cbc7",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 81
+          },
+          {
+            "itemId": "7d5dd2a0-c2ba-d663-de2f-14843c88b383",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "42431c81-8c9e-87c5-6a3d-47344931df53",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 77
+          },
+          {
+            "itemId": "837f079f-1257-486a-9ef1-b910da677981",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "081a1c01-f504-40b4-b7d0-59d9f8c4d918",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 16
+          },
+          {
+            "itemId": "a1c6f586-c60c-929c-276d-bf24f0e174d1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "6116b348-0b54-d20f-ac3a-09d285ea5dc5",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "4754dd83-4a0b-41d5-aaa5-8be886d93629",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "96c15281-3347-1b4e-b464-4613d4047bba",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 44
+          },
+          {
+            "itemId": "0d494b76-58cd-4744-aa3e-affe0e4ebb87",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 35
+          },
+          {
+            "itemId": "fb867518-05b7-497f-afbc-5b88a490469b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "1eb4c044-716e-4a26-80f3-be2a7f30fe70",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 13
+          },
+          {
+            "itemId": "7411f28b-5ea9-ce1e-46d4-e1f31ec4b0fe",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "36e0ec59-ab45-e654-c5e4-9bda569ea3b7",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 50
+          },
+          {
+            "itemId": "18f14347-4294-ec5a-9d47-62b8791084ac",
+            "minCount": 3,
+            "maxCount": 6,
+            "weight": 18
+          },
+          {
+            "itemId": "aa27137d-eb9f-473b-290e-2b8467add1c4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "bc7973d3-488f-54a0-3f59-93285b2fda7f",
+            "minCount": 6,
+            "maxCount": 8,
+            "weight": 9
+          },
+          {
+            "itemId": "81afb63a-be28-0e12-47d0-e2eba32e1365",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 101
+          },
+          {
+            "itemId": "1d4db1f9-f350-44ad-b19c-87fd57ac4ae1",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 34
+          },
+          {
+            "itemId": "06b9a70e-2456-10e9-f241-22f31a9f43e1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 40
+          },
+          {
+            "itemId": "b584305e-7ff3-54b9-af7d-7e9c07c890d1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "c409783a-8f32-fa9f-1026-54bbaaaedc38",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "bda92a47-adde-2188-0c18-2f091958bf34",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 8
+          },
+          {
+            "itemId": "c14ba849-ef0b-6b26-cfeb-f6b7c6cc7d00",
+            "minCount": 1,
+            "maxCount": 4,
+            "weight": 51
+          },
+          {
+            "itemId": "13062bb3-f148-7ede-deee-f3e550e8c8b2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 56
+          },
+          {
+            "itemId": "250b2d5d-685e-c75e-e2f3-6b922ce318d0",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "ea389d44-f530-3443-440c-d9c0bc89f53b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 13
+          },
+          {
+            "itemId": "b168485f-dd72-4c6a-af04-46858c42d8a1",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 26
+          },
+          {
+            "itemId": "84aaf925-dbe5-f122-9139-08098789e4f8",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 82
+          },
+          {
+            "itemId": "f274c113-0017-4eb7-bf29-fceb6373a2d3",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "0014bea1-1588-fed5-16e1-9ae3a6983e5c",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 58
+          },
+          {
+            "itemId": "c290939b-a19f-c3c6-d310-b34fee81bd56",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 22
+          },
+          {
+            "itemId": "ae6efe59-cc9c-61c0-0ac3-25c93a11138e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 38
+          },
+          {
+            "itemId": "f998cbd3-433a-db65-8707-0a160bdd63ee",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 60
+          },
+          {
+            "itemId": "1c548de0-92d4-3ba2-84d1-fc2671d388cb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "ab5e5e1e-1b73-9ba0-0e6b-2d5051585e69",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 22
+          },
+          {
+            "itemId": "85a279d4-d403-4487-d96d-17a91604e638",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "595660a4-85b5-ac91-45be-ded273457fe4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "32932f8e-56cb-9a0d-8c52-6c91b254068a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "cc92a51e-e8a0-b0b8-d81d-3dbc7f25a8e8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 23
+          },
+          {
+            "itemId": "e6e669cd-4fb6-dd0f-8eee-1644b53c3eaf",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "408bb17b-da92-0cea-7496-ee01c6a542d7",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 11
+          },
+          {
+            "itemId": "e7c7f2ff-4233-0824-5d87-3344c9082616",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 26
+          },
+          {
+            "itemId": "ab316728-9922-430c-808b-ff3b6e3cd00a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 15
+          },
+          {
+            "itemId": "d3165763-3ea0-7817-3370-049ba0cc545a",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 20
+          },
+          {
+            "itemId": "98d448b8-4f4c-7470-db01-e5f8b1e065e5",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 13
+          },
+          {
+            "itemId": "55d8cf9b-27a2-b059-2697-6084be68304e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "9daf4912-7cd2-172d-6d1b-aa4bd3fc8319",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "8130deac-949a-4016-f7f2-e5dad0df7018",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "07e88c0d-1bc5-dc66-9121-8be6f437ec30",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 34
+          }
+        ]
+      }
+    ],
+    "crystalDropChance": 1.0,
+    "crystalWeights": {
+      "LEGENDARY": 1000
+    }
+  },
+  "OOBE": {
+    "minXp": 100,
+    "maxXp": 150,
+    "minRubies": 1,
+    "maxRubies": 2,
+    "itemPools": [
+      {
+        "rolls": 2,
+        "entries": [
+          {
+            "itemId": "7f99f866-55e9-8c16-463d-33ec18ccf535",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 58
+          },
+          {
+            "itemId": "79c98155-b1d5-13e0-ac5d-a8c3c9a48d83",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 35
+          },
+          {
+            "itemId": "c2fdbc1c-60ab-396c-22a8-d9a3df37555e",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 38
+          },
+          {
+            "itemId": "74b80b10-4980-b079-5b4f-5f5051477cce",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 20
+          },
+          {
+            "itemId": "b6dd1cb9-cd05-4a90-ba32-7b18246dd5f1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "64db15cc-5620-3b5e-22b3-11ceab6a776b",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 19
+          },
+          {
+            "itemId": "84aaf925-dbe5-f122-9139-08098789e4f8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 39
+          },
+          {
+            "itemId": "a3ffe4bd-2a20-3f4e-cbae-64883ee7bfd3",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 6
+          },
+          {
+            "itemId": "b13ff23c-7c39-c14e-c04f-61f43fe55570",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "bd3db2c5-1dbd-8f99-9064-4547590523ef",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 27
+          },
+          {
+            "itemId": "290f92ba-1541-8bd2-97dd-eb7f233031b8",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 21
+          },
+          {
+            "itemId": "8e15a09c-0eb3-a84d-781e-b9b14ab71f9e",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "d129857c-2182-ed2e-a42e-5857d527f456",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "01eb6e48-c264-8670-e4fe-eb3d84b38083",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 15
+          },
+          {
+            "itemId": "16efd285-2ece-c1cf-9b31-632c8958e482",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 19
+          },
+          {
+            "itemId": "f4303405-3ff8-690c-104f-e7c42fe35c9d",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 20
+          },
+          {
+            "itemId": "cd132152-9966-4050-904e-6ae6ffb885bb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "c2fead8a-3539-da39-047c-4c156c4438fe",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 17
+          },
+          {
+            "itemId": "cd621b71-a549-6751-24a1-41d60618e759",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 22
+          },
+          {
+            "itemId": "e5a9653f-62bf-1782-cc4c-4deafd4ab098",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 33
+          },
+          {
+            "itemId": "538fb01a-61f7-9513-d991-a416641ae037",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 21
+          },
+          {
+            "itemId": "37fd2847-31d3-37f4-2bbc-d29752ef5405",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 27
+          },
+          {
+            "itemId": "a3435b17-e552-4390-8853-908b24dbba6c",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 26
+          },
+          {
+            "itemId": "fabec585-3c93-49c4-0ec5-4184cb24cbc7",
+            "minCount": 1,
+            "maxCount": 2,
+            "weight": 12
+          },
+          {
+            "itemId": "ba92ca3d-6afb-f37c-a71f-b85f0c5b9c24",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 25
+          },
+          {
+            "itemId": "c409783a-8f32-fa9f-1026-54bbaaaedc38",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 12
+          },
+          {
+            "itemId": "18f14347-4294-ec5a-9d47-62b8791084ac",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 7
+          },
+          {
+            "itemId": "c14fc209-f280-bccc-bb4a-6c2a3fc71abc",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 19
+          },
+          {
+            "itemId": "f67bacad-40aa-b7bc-0a53-629aed2b3ae0",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 36
+          },
+          {
+            "itemId": "04b60854-7133-be6c-caeb-3ab7919b8a62",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 34
+          },
+          {
+            "itemId": "00aaa165-3797-13f6-a8d1-6d5449316e15",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 31
+          },
+          {
+            "itemId": "21959c50-9406-299c-f8ad-5300052eb31b",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 29
+          },
+          {
+            "itemId": "730573d1-ba59-4fd4-89e0-85d4647466c2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 33
+          },
+          {
+            "itemId": "20dbd5fc-06b7-1aa1-5943-7ddaa2061e6a",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "c6692b8d-e595-591a-bd8a-0f468df3af07",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 20
+          },
+          {
+            "itemId": "f9a704a1-853d-4afd-92f5-285fb2aa2039",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 28
+          },
+          {
+            "itemId": "81afb63a-be28-0e12-47d0-e2eba32e1365",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "713ddf6c-1163-3ac3-9ab3-315dc18fb9ca",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "06b9a70e-2456-10e9-f241-22f31a9f43e1",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 14
+          },
+          {
+            "itemId": "9a0b3501-a1db-0d8c-b04a-f82a9d9d8c72",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 9
+          },
+          {
+            "itemId": "0d78acb3-3dc9-bbc4-01ae-8b10c76867f9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "ea7306fa-9dd0-897f-d1a8-2529521cd5f2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 5
+          },
+          {
+            "itemId": "12c4d89a-1d8f-664e-3918-4331a63a39ec",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 7
+          },
+          {
+            "itemId": "73bbd3e1-7346-4eea-ab84-2baaca4fef53",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 24
+          },
+          {
+            "itemId": "a1aaafc1-3fe0-118d-15f7-1edec233ce78",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 20
+          },
+          {
+            "itemId": "5f1a3136-2f8b-e960-2dbe-62b292b4b8c2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "bbba2027-8d33-bcce-535c-79ea94c22cee",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 20
+          },
+          {
+            "itemId": "bc7973d3-488f-54a0-3f59-93285b2fda7f",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 11
+          },
+          {
+            "itemId": "04eafeb1-0eff-f85e-9ac9-ea6c69024035",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 35
+          },
+          {
+            "itemId": "285b1cdb-23bc-4cc0-83e2-361f90ac3dd7",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "7ce55883-65c3-faa7-cbb8-9f2d872146a7",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 22
+          },
+          {
+            "itemId": "bfa1ceb6-2ec2-24b0-f664-2b34bdf923bb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 10
+          },
+          {
+            "itemId": "4116dc9b-47b4-4497-a3c7-7b69685b350c",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 19
+          },
+          {
+            "itemId": "d78d2bdc-766f-e977-f0fb-15edc49d01e9",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 24
+          },
+          {
+            "itemId": "67223b6d-9de0-f2a5-25ab-1be09c7ef7ef",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 30
+          },
+          {
+            "itemId": "815afac8-1606-7013-a2aa-1ccb6cf74de3",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 25
+          },
+          {
+            "itemId": "b1bae897-bbe3-226e-b28f-6f94fcbda4db",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 13
+          },
+          {
+            "itemId": "a2ff336f-5122-1736-c0d6-1556fe9d3e50",
+            "minCount": 2,
+            "maxCount": 3,
+            "weight": 8
+          },
+          {
+            "itemId": "9b925673-d56d-435f-4728-0790727b33d3",
+            "minCount": 1,
+            "maxCount": 3,
+            "weight": 16
+          },
+          {
+            "itemId": "09d5e6ff-3d69-d7b9-d74b-6ca796881c74",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 17
+          },
+          {
+            "itemId": "950c6bb0-eb0d-cb50-a579-f0916dd30ac4",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 16
+          },
+          {
+            "itemId": "a5a48e3f-4df6-5100-aa95-e81b3273ecd2",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 32
+          },
+          {
+            "itemId": "c290939b-a19f-c3c6-d310-b34fee81bd56",
+            "minCount": 2,
+            "maxCount": 4,
+            "weight": 5
+          },
+          {
+            "itemId": "b99f2db1-bb67-0fca-6f3b-85cccda6bfe9",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 26
+          },
+          {
+            "itemId": "135f3b43-2404-31ba-e51a-d8f14eb76d1e",
+            "minCount": 2,
+            "maxCount": 3,
+            "weight": 23
+          },
+          {
+            "itemId": "913156b3-c545-a8a1-8dec-0df0095af863",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 11
+          },
+          {
+            "itemId": "332466c8-2358-4fca-b0b2-9949b63ca5fb",
+            "minCount": 1,
+            "maxCount": 1,
+            "weight": 26
+          }
+        ]
+      }
+    ],
+    "crystalDropChance": 1.0,
+    "crystalWeights": {
+      "COMMON": 1000
+    }
+  }
+}
