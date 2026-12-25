@@ -1,9 +1,9 @@
 {
-  "minCount": 1,
-  "maxCount": 3,
-  "chancePerSpawnCycle": 50,
+  "minCount": 0,
+  "maxCount": 2,
+  "chancePerSpawnCycle": 25,
   "minSpawnDelayMs": 60000,
-  "maxSpawnDelayMs": 300000,
+  "maxSpawnDelayMs": 600000,
   "minDurationMs": 900000,
   "maxDurationMs": 1800000,
   "rarityWeights": {
