@@ -1,0 +1,19 @@
+{
+  "minCount": 1,
+  "maxCount": 3,
+  "maxActivePerTile": 0,
+  "chancePerSpawnCycle": 100,
+  "minSpawnDelayMs": 60000,
+  "maxSpawnDelayMs": 120000,
+  "minDurationMs": 120000,
+  "maxDurationMs": 300000,
+  "rubyDropChance": 100,
+  "categoryWeights": {
+    "tree": 25,
+    "grass": 25,
+    "stone": 15,
+    "animal": 20,
+    "chest": 5
+  },
+  "tappableWeights": {}
+}
