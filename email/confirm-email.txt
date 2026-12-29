@@ -1,0 +1,5 @@
+Please confirm your {{ServerName}} account by opening the link below:
+
+{{Link}}
+
+If you didn't request this email confirmation, you can safely ignore this email.

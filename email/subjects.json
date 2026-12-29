@@ -1,0 +1,5 @@
+{
+  "ConfirmEmail": "Confirm your {{ServerName}} email",
+  "ResetPassword": "Reset your {{ServerName}} password",
+  "ResetPasswordCode": "Reset your {{ServerName}} password"
+}
